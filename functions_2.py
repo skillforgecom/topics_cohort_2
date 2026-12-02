@@ -27,6 +27,13 @@ def multiplication(x,y):
     result = x * y
     return result
 
-multi_res = multiplication(2,3)
-print(multi_res)
+# multi_res = multiplication(2,3)
+# print(multi_res)
+
+def greeting_again(name, greeting = "Hi"):
+    print(f"{greeting} {name}")
+
+greeting_again("Ihuoma", "Hello")
+greeting_again("Ihuoma")
+
 
