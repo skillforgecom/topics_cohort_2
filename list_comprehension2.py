@@ -32,5 +32,16 @@
 
 # btw 1 -> 40, filter out those with 3 in them 
 
-nums_with_3 = [num for num in range(1,41) if "3" in str(num)]
-print(nums_with_3)
+# nums_with_3 = [num for num in range(1,41) if "3" in str(num)]
+# print(nums_with_3)
+
+scores = [82,60,55,25,30,82,47,90,56,55]
+
+grade = ["Pass" if score >=50 else "Fail" for score in scores]
+# print(grade)
+
+pass_grade = [score for score in scores if score >= 50]
+# print(pass_grade)
+
+unique_nos = set(scores)
+print(len(unique_nos))
